@@ -1,12 +1,12 @@
 {
-    "version": "ef0b97a",
+    "version": "9878a99",
     "description": "Xash3D FWGS engine",
     "homepage": "https://github.com/FWGS/xash3d-fwgs/",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
             "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-win32-amd64.7z",
-            "hash": "41f08dd8bea4676d7b3f401884304284ea16cea8a485f38cf3a2df4442632207"
+            "hash": "4487a7b04a2daa1662e4b9049a9feb026c78d9a7006710c34e96c43e888033fb"
         }
     },
     "persist": "valve",
